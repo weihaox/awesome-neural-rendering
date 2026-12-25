@@ -31,3 +31,7 @@ CVPR 2020. [[PDF](https://arxiv.org/abs/1912.12215)] [[Code](https://github.com/
 **SelectionGAN: Multi-Channel Attention Selection GAN with Cascaded Semantic Guidance for Cross-View Image Translation.**<br>
 *Hao Tang, Dan Xu, Nicu Sebe, Yanzhi Wang, Jason J. Corso, Yan Yan.*<br>
 VPR 2019. [[PDF](https://arxiv.org/abs/1904.06807)] [[Code](https://github.com/Ha0Tang/SelectionGAN)]
+
+**Neural Rendering in Unity: Supervision Methods for Neural Rendering.**<br>
+*Preetham Gujjula, Gabe Montague, [Matthew Tancik](https://www.matthewtancik.com/).*<br>
+UC Berkeley CS284A project 2019, retrained 2026. [[Code](https://github.com/montaguegabe/unity-neural-rendering)] [[Model](https://huggingface.co/montaguegabe/unity-neural-rendering)]
